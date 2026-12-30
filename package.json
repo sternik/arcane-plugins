@@ -1,0 +1,19 @@
+{
+  "name": "arcane-plugins",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "plugins/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "check": "npm run check --workspaces --if-present",
+    "generate": "npm run build --workspaces --if-present && node scripts/build-registry.ts",
+    "test": "scripts/each-plugin.sh go test ./...",
+    "check:versions": "node scripts/check-versions.ts"
+  },
+  "devDependencies": {
+    "fflate": "0.8.4",
+    "yaml": "2.9.1"
+  }
+}

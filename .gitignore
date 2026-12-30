@@ -1,0 +1,23 @@
+# Secrets and local artifacts
+.env
+.env.*
+
+# Registry output
+/build/
+*.zip
+index.json
+
+# Frontend
+node_modules/
+plugins/*/.svelte-kit/
+plugins/*/dist/
+
+# Go
+*.test
+*.out
+coverage.*
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
