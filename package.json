@@ -15,5 +15,9 @@
   "devDependencies": {
     "fflate": "0.8.4",
     "yaml": "2.9.1"
+  },
+  "overrides": {
+    "@sveltejs/kit": "3.5.3",
+    "cookie": "2.0.2"
   }
 }
