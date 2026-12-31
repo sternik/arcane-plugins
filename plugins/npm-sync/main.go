@@ -23,7 +23,7 @@ func main() {
 	plugin.Register(plugin.Plugin{
 		ID:      "npm-sync",
 		Name:    "Nginx Proxy Manager sync",
-		Version: "0.7.1",
+		Version: "0.7.2",
 		Author:  "sternik",
 		Description: "Manage Nginx Proxy Manager (Proxy Manager) proxy hosts from Arcane containers. " +
 			"Refresh (sync) only reads containers and the Proxy Manager. Saving an edit creates or updates " +
