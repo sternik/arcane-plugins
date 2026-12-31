@@ -9,13 +9,6 @@ Add this repository as a registry in Arcane
 `https://github.com/sternik/arcane-plugins`, or install a plugin ZIP from the
 latest release.
 
-How the GitHub registry URL works: Arcane recognizes `github.com/<owner>/<repo>`
-and reads `index.json` from the latest stable release
-(`https://github.com/<owner>/<repo>/releases/latest/download/index.json`).
-The release must contain `index.json` and the ZIP files referenced by it. For a
-different domain (like `https://plugins.getarcane.app/`), the registry URL must
-serve `index.json` directly.
-
 ## Plugins
 
 | Plugin | Description |
